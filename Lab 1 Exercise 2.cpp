@@ -5,13 +5,8 @@ using namespace std;
 int main()
 {
     cout << "Hello\tWorld!" << endl;
-    cout << "First line\nSecond line" << endl;
-    cout << "Vertical tab\vNext text" << endl;
-    cout << "Double quote: \"" << endl;
-    cout << "Apostrophe: \'" << endl;
-    cout << "Question mark: \?" << endl;
-    cout << "Backslash: \\" << endl;
-    cout << "Audible alert: \a" << endl;
+    cout << "\t \"\\My name is Timothy\\\"\a" << endl;
+    cout << "\'Matrix Number : B032610754\' " << endl;
 
     return 0;
 }
